@@ -1,6 +1,26 @@
 {
   "name": "@nuomi1/config",
   "version": "0.0.1",
+  "description": "Nuomi1's oxlint and oxfmt config",
+  "keywords": [
+    "eslint",
+    "oxfmt",
+    "oxlint",
+    "prettier"
+  ],
+  "homepage": "https://github.com/nuomi1/config",
+  "bugs": {
+    "url": "https://github.com/nuomi1/config/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "nuomi1",
+    "url": "https://github.com/nuomi1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nuomi1/config.git"
+  },
   "files": [
     "dist"
   ],
@@ -10,6 +30,10 @@
     "./oxfmt": "./dist/oxfmt.mjs",
     "./oxlint": "./dist/oxlint.mjs",
     "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
   },
   "scripts": {
     "prepare": "vp config",

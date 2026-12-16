@@ -4,14 +4,7 @@ import { fmt, lint } from "./src";
 
 export default defineConfig({
   fmt,
-  lint: {
-    ...lint,
-    jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],
-    rules: {
-      ...lint.rules,
-      "vite-plus/prefer-vite-plus-imports": "error",
-    },
-  },
+  lint,
   pack: {
     deps: {
       neverBundle: ["oxfmt", "oxlint"],

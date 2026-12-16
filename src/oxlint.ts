@@ -8,6 +8,7 @@ export const lint = defineConfig({
   env: {
     builtin: true,
   },
+  jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],
   options: {
     typeAware: true,
     typeCheck: true,
@@ -27,5 +28,6 @@ export const lint = defineConfig({
     eqeqeq: ["error", "always", { null: "ignore" }],
     "sort-keys": ["error"],
     "sort-vars": ["error"],
+    "vite-plus/prefer-vite-plus-imports": "error",
   },
 });

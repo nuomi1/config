@@ -1,7 +1,5 @@
 import { defineConfig } from "vite-plus";
 
-import tsdownConfig from "./tsdown.config.js";
-
 export default defineConfig({
   fmt: {},
   lint: {
@@ -9,7 +7,16 @@ export default defineConfig({
     options: { typeAware: true, typeCheck: true },
     rules: { "vite-plus/prefer-vite-plus-imports": "error" },
   },
-  pack: tsdownConfig,
+  pack: {
+    deps: {
+      neverBundle: ["oxfmt", "oxlint"],
+    },
+    entry: {
+      oxfmt: "./src/oxfmt.ts",
+      oxlint: "./src/oxlint.ts",
+    },
+    exports: true,
+  },
   staged: {
     "*": "vp check --fix",
   },

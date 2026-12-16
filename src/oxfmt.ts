@@ -1,6 +1,6 @@
 import { defineConfig } from "oxfmt";
 
-export default defineConfig({
+export const fmt = defineConfig({
   ignorePatterns: [".agents/skills"],
   sortImports: true,
   sortPackageJson: {

@@ -12,6 +12,7 @@ export default defineConfig({
       neverBundle: ["oxfmt", "oxlint"],
     },
     entry: {
+      index: "./src/index.ts",
       oxfmt: "./src/oxfmt.ts",
       oxlint: "./src/oxlint.ts",
     },

@@ -1,1 +1,2 @@
-console.log("Hello via Bun!");
+export { fmt } from "./oxfmt";
+export { lint } from "./oxlint";

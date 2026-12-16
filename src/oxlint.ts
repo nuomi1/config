@@ -1,6 +1,6 @@
 import { defineConfig } from "oxlint";
 
-export default defineConfig({
+export const lint = defineConfig({
   categories: {
     correctness: "error",
     perf: "warn",

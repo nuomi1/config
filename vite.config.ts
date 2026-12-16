@@ -1,11 +1,16 @@
 import { defineConfig } from "vite-plus";
 
+import { fmt, lint } from "./src";
+
 export default defineConfig({
-  fmt: {},
+  fmt,
   lint: {
+    ...lint,
     jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],
-    options: { typeAware: true, typeCheck: true },
-    rules: { "vite-plus/prefer-vite-plus-imports": "error" },
+    rules: {
+      ...lint.rules,
+      "vite-plus/prefer-vite-plus-imports": "error",
+    },
   },
   pack: {
     deps: {

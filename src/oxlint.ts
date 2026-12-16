@@ -12,7 +12,17 @@ export const lint = defineConfig({
     typeAware: true,
     typeCheck: true,
   },
-  plugins: ["eslint", "import", "node", "oxc", "promise", "typescript", "unicorn"],
+  plugins: [
+    "eslint",
+    "import",
+    "jsdoc",
+    "node",
+    "oxc",
+    "promise",
+    "typescript",
+    "unicorn",
+    "vitest",
+  ],
   rules: {
     eqeqeq: ["error", "always", { null: "ignore" }],
     "sort-keys": ["error"],

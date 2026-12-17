@@ -8,6 +8,7 @@ export const lint = defineConfig({
   env: {
     builtin: true,
   },
+  ignorePatterns: [],
   jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],
   options: {
     typeAware: true,

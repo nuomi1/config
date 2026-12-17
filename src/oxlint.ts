@@ -26,6 +26,7 @@ export const lint = defineConfig({
   ],
   rules: {
     eqeqeq: ["error", "always", { null: "ignore" }],
+    "sort-imports": ["error", { ignoreDeclarationSort: true }],
     "sort-keys": ["error"],
     "sort-vars": ["error"],
     "vite-plus/prefer-vite-plus-imports": "error",

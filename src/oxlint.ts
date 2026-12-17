@@ -26,9 +26,15 @@ export const lint = defineConfig({
   ],
   rules: {
     eqeqeq: ["error", "always", { null: "ignore" }],
+    "import/consistent-type-specifier-style": ["error", "prefer-top-level"],
+    "import/no-duplicates": "error",
     "sort-imports": ["error", { ignoreDeclarationSort: true }],
     "sort-keys": ["error"],
     "sort-vars": ["error"],
+    "typescript/consistent-type-imports": [
+      "error",
+      { fixStyle: "separate-type-imports", prefer: "type-imports" },
+    ],
     "vite-plus/prefer-vite-plus-imports": "error",
   },
 });

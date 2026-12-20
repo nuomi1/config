@@ -1,6 +1,6 @@
 {
   "name": "@nuomi1/config",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "description": "Nuomi1's oxlint and oxfmt config",
   "keywords": [
     "eslint",
